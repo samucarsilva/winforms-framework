@@ -1,0 +1,11 @@
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\bin\Debug\Mind-Break.exe.config
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\bin\Debug\Mind-Break.exe
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\bin\Debug\Mind-Break.pdb
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind-Break.csproj.AssemblyReference.cache
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind_Break.MindBreak.resources
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind_Break.Properties.Resources.resources
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind-Break.csproj.GenerateResource.cache
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind-Break.csproj.CoreCompileInputs.cache
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind-Break.exe
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind-Break.pdb
+C:\Users\Sami\source\repos\Mind-Break\Mind-Break\obj\Debug\Mind-Break.exe.config
