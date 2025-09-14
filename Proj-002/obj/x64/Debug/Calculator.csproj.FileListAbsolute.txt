@@ -1,0 +1,11 @@
+C:\Users\Sami\source\repos\Calculator\bin\x64\Debug\Calculator.exe.config
+C:\Users\Sami\source\repos\Calculator\bin\x64\Debug\Calculator.exe
+C:\Users\Sami\source\repos\Calculator\bin\x64\Debug\Calculator.pdb
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.csproj.AssemblyReference.cache
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.Calculator.resources
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.Properties.Resources.resources
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.csproj.GenerateResource.cache
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.exe
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.pdb
+C:\Users\Sami\source\repos\Calculator\obj\x64\Debug\Calculator.exe.config
